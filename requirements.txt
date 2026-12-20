@@ -1,0 +1,12 @@
+numpy
+pandas
+Pillow
+matplotlib
+scikit-learn
+scikit-image
+tqdm
+torch
+torchvision
+open_clip_torch
+gradio
+streamlit

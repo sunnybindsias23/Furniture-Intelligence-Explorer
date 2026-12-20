@@ -1,0 +1,10 @@
+query_product_name,method,category_match_percentage
+MLA,CLIP,0.0
+MLA,Colour Histogram,0.0
+MLA,HOG,0.0
+NORRKER,CLIP,30.0
+NORRKER,Colour Histogram,0.0
+NORRKER,HOG,80.0
+RISSLA,CLIP,0.0
+RISSLA,Colour Histogram,0.0
+RISSLA,HOG,0.0

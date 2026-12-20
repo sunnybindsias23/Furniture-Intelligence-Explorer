@@ -1,0 +1,10 @@
+query_product_name,query_product_id,query_family,method,total_recommendations,matching_recommendations,family_match_percentage
+MLA,500.210.76,Other,CLIP,10,0,
+MLA,500.210.76,Other,Colour Histogram,10,0,
+MLA,500.210.76,Other,HOG,10,0,
+NORRKER,402.753.42,Seating,CLIP,10,9,90.0
+NORRKER,402.753.42,Seating,Colour Histogram,10,5,50.0
+NORRKER,402.753.42,Seating,HOG,10,10,100.0
+RISSLA,902.461.54,Storage,CLIP,10,10,100.0
+RISSLA,902.461.54,Storage,Colour Histogram,10,0,0.0
+RISSLA,902.461.54,Storage,HOG,10,5,50.0

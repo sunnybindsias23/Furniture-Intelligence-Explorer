@@ -1,0 +1,31 @@
+method,rank,product_id,name,category,color,similarity
+Colour Histogram,1,902.461.54,RISSLA,"Box file, set of 3",Black,0.9977176
+Colour Histogram,2,702.645.54,HLL,"Chair cushion, outdoor",Black,0.99762493
+Colour Histogram,3,902.644.78,HLL,"Chair cushion, outdoor",Black,0.99762493
+Colour Histogram,4,790.255.78,"KUNGSHOLMEN,KUNGS","4-seat conversation set, outdoor",Black-brown,0.99755144
+Colour Histogram,5,602.610.37,ARKELSTORP,Desk,Black,0.9970149
+Colour Histogram,6,702.828.31,GUNNERN,Pedestal table,Grey,0.9969711
+Colour Histogram,7,101.356.59,MARIUS,Stool,Black,0.99687636
+Colour Histogram,8,790.403.38,RYGGESTAD,Table,"Black,karpalund black",0.9968495
+Colour Histogram,9,802.251.66,IDOLF,Chair,Black,0.9967735
+Colour Histogram,10,402.152.06,HEKTAR,Pendant lamp,Dark grey,0.9967704
+HOG,1,703.200.17,HEMNES,Bedside table,Yellow,0.8138658
+HOG,2,902.137.52,HEMNES,Mirror,White,0.780476
+HOG,3,203.074.81,LOHALS,"Rug, flatwoven",Natural,0.7723383
+HOG,4,002.773.95,LOHALS,"Rug, flatwoven",Natural,0.7723383
+HOG,5,303.083.95,RSKOG,Bar stool,Beige,0.768554
+HOG,6,503.286.70,LIXHULT,Cabinet,"Metal,red",0.766168
+HOG,7,103.196.63,STJRNBILD,"Quilt cover,pillowcase for cot",Multicolour,0.7592801
+HOG,8,502.881.79,EKESTAD,Glass door,Oak,0.75917125
+HOG,9,602.236.20,HEMNES,Shelving unit,White,0.75634336
+HOG,10,302.176.54,HEMNES,Shelving unit,White,0.75634336
+CLIP,1,402.753.42,NORRKER,Chair,White birch,0.7142829
+CLIP,2,002.907.83,FLISAT,Book display,,0.7138987
+CLIP,3,901.904.11,BEKVM,"Stepladder, 3 steps",Beech,0.70203954
+CLIP,4,502.984.18,FLISAT,Children's table,,0.6950798
+CLIP,5,402.735.93,FLISAT,Children's stool,,0.69458663
+CLIP,6,202.753.38,NORRKER,Table,White birch,0.69019693
+CLIP,7,302.994.85,KNOTTEN,Standing desk,White birch,0.6847334
+CLIP,8,002.753.44,NORRKER,Stool,White birch,0.6784197
+CLIP,9,902.530.74,RGRUND,Towel rack chair,Bamboo,0.67594624
+CLIP,10,002.908.15,NORRKER,Table,White birch,0.6713416

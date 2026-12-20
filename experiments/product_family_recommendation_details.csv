@@ -1,0 +1,91 @@
+query_product_id,query_product_name,method,rank,product_id,name,category,color,similarity,query_family,recommended_family,family_match
+500.210.76,MLA,Colour Histogram,1,902.461.54,RISSLA,"Box file, set of 3",Black,0.9977176,Other,Storage,False
+500.210.76,MLA,Colour Histogram,2,702.645.54,HLL,"Chair cushion, outdoor",Black,0.99762493,Other,Seating,False
+500.210.76,MLA,Colour Histogram,3,902.644.78,HLL,"Chair cushion, outdoor",Black,0.99762493,Other,Seating,False
+500.210.76,MLA,Colour Histogram,4,790.255.78,"KUNGSHOLMEN,KUNGS","4-seat conversation set, outdoor",Black-brown,0.99755144,Other,Seating,False
+500.210.76,MLA,Colour Histogram,5,602.610.37,ARKELSTORP,Desk,Black,0.9970149,Other,Other,False
+500.210.76,MLA,Colour Histogram,6,702.828.31,GUNNERN,Pedestal table,Grey,0.9969711,Other,Other,False
+500.210.76,MLA,Colour Histogram,7,101.356.59,MARIUS,Stool,Black,0.99687636,Other,Seating,False
+500.210.76,MLA,Colour Histogram,8,790.403.38,RYGGESTAD,Table,"Black,karpalund black",0.9968495,Other,Other,False
+500.210.76,MLA,Colour Histogram,9,802.251.66,IDOLF,Chair,Black,0.9967735,Other,Seating,False
+500.210.76,MLA,Colour Histogram,10,402.152.06,HEKTAR,Pendant lamp,Dark grey,0.9967704,Other,Other,False
+500.210.76,MLA,HOG,1,703.200.17,HEMNES,Bedside table,Yellow,0.8138658,Other,Other,False
+500.210.76,MLA,HOG,2,902.137.52,HEMNES,Mirror,White,0.780476,Other,Other,False
+500.210.76,MLA,HOG,3,203.074.81,LOHALS,"Rug, flatwoven",Natural,0.7723383,Other,Other,False
+500.210.76,MLA,HOG,4,002.773.95,LOHALS,"Rug, flatwoven",Natural,0.7723383,Other,Other,False
+500.210.76,MLA,HOG,5,303.083.95,RSKOG,Bar stool,Beige,0.768554,Other,Seating,False
+500.210.76,MLA,HOG,6,503.286.70,LIXHULT,Cabinet,"Metal,red",0.766168,Other,Storage,False
+500.210.76,MLA,HOG,7,103.196.63,STJRNBILD,"Quilt cover,pillowcase for cot",Multicolour,0.7592801,Other,Other,False
+500.210.76,MLA,HOG,8,502.881.79,EKESTAD,Glass door,Oak,0.75917125,Other,Other,False
+500.210.76,MLA,HOG,9,602.236.20,HEMNES,Shelving unit,White,0.75634336,Other,Storage,False
+500.210.76,MLA,HOG,10,302.176.54,HEMNES,Shelving unit,White,0.75634336,Other,Storage,False
+500.210.76,MLA,CLIP,1,402.753.42,NORRKER,Chair,White birch,0.7142829,Other,Seating,False
+500.210.76,MLA,CLIP,2,002.907.83,FLISAT,Book display,,0.7138987,Other,Other,False
+500.210.76,MLA,CLIP,3,901.904.11,BEKVM,"Stepladder, 3 steps",Beech,0.70203954,Other,Other,False
+500.210.76,MLA,CLIP,4,502.984.18,FLISAT,Children's table,,0.6950798,Other,Other,False
+500.210.76,MLA,CLIP,5,402.735.93,FLISAT,Children's stool,,0.69458663,Other,Seating,False
+500.210.76,MLA,CLIP,6,202.753.38,NORRKER,Table,White birch,0.69019693,Other,Other,False
+500.210.76,MLA,CLIP,7,302.994.85,KNOTTEN,Standing desk,White birch,0.6847334,Other,Other,False
+500.210.76,MLA,CLIP,8,002.753.44,NORRKER,Stool,White birch,0.6784197,Other,Seating,False
+500.210.76,MLA,CLIP,9,902.530.74,RGRUND,Towel rack chair,Bamboo,0.67594624,Other,Seating,False
+500.210.76,MLA,CLIP,10,002.908.15,NORRKER,Table,White birch,0.6713416,Other,Other,False
+402.753.42,NORRKER,Colour Histogram,1,802.753.40,NORRKER,Bench,White birch,0.998942,Seating,Seating,True
+402.753.42,NORRKER,Colour Histogram,2,803.083.93,RSKOG,Stool,Beige,0.99879366,Seating,Seating,True
+402.753.42,NORRKER,Colour Histogram,3,303.083.95,RSKOG,Bar stool,Beige,0.9987454,Seating,Seating,True
+402.753.42,NORRKER,Colour Histogram,4,002.908.15,NORRKER,Table,White birch,0.998288,Seating,Other,False
+402.753.42,NORRKER,Colour Histogram,5,903.200.97,GRNADAL,Rocking-chair,"Grey,natural",0.9982149,Seating,Seating,True
+402.753.42,NORRKER,Colour Histogram,6,902.049.03,GURLI,Throw,"White,beige",0.9982045,Seating,Other,False
+402.753.42,NORRKER,Colour Histogram,7,003.014.99,NORRKER,Bar stool with backrest,White birch,0.99800974,Seating,Seating,True
+402.753.42,NORRKER,Colour Histogram,8,302.006.96,URSULA,Throw,White,0.99757504,Seating,Other,False
+402.753.42,NORRKER,Colour Histogram,9,302.994.85,KNOTTEN,Standing desk,White birch,0.99751526,Seating,Other,False
+402.753.42,NORRKER,Colour Histogram,10,203.063.87,GJRA,Bed frame,Birch,0.9974589,Seating,Other,False
+402.753.42,NORRKER,HOG,1,003.015.26,NORRKER,Chair,Black,0.9196813,Seating,Seating,True
+402.753.42,NORRKER,HOG,2,601.963.58,SUNDVIK,Children's chair,White,0.83466136,Seating,Seating,True
+402.753.42,NORRKER,HOG,3,202.013.33,PREBEN,Chair,"Brown-black,ten light grey",0.83400345,Seating,Seating,True
+402.753.42,NORRKER,HOG,4,902.639.02,IVAR,Chair,Pine,0.831555,Seating,Seating,True
+402.753.42,NORRKER,HOG,5,602.470.51,GAMLEBY,Chair,"Light antique stain,grey",0.8231635,Seating,Seating,True
+402.753.42,NORRKER,HOG,6,002.460.78,JANINGE,Chair,White,0.81738055,Seating,Seating,True
+402.753.42,NORRKER,HOG,7,401.536.99,KRITTER,Children's chair,White,0.81296,Seating,Seating,True
+402.753.42,NORRKER,HOG,8,602.460.80,JANINGE,Chair,Yellow,0.81220466,Seating,Seating,True
+402.753.42,NORRKER,HOG,9,402.288.12,IDOLF,Chair,White,0.80744356,Seating,Seating,True
+402.753.42,NORRKER,HOG,10,602.178.22,INGOLF,Chair,Brown-black,0.8034648,Seating,Seating,True
+402.753.42,NORRKER,CLIP,1,902.639.02,IVAR,Chair,Pine,0.87675506,Seating,Seating,True
+402.753.42,NORRKER,CLIP,2,003.014.99,NORRKER,Bar stool with backrest,White birch,0.82553005,Seating,Seating,True
+402.753.42,NORRKER,CLIP,3,003.015.26,NORRKER,Chair,Black,0.79328907,Seating,Seating,True
+402.753.42,NORRKER,CLIP,4,402.735.93,FLISAT,Children's stool,,0.79210716,Seating,Seating,True
+402.753.42,NORRKER,CLIP,5,202.753.38,NORRKER,Table,White birch,0.78936327,Seating,Other,False
+402.753.42,NORRKER,CLIP,6,402.288.12,IDOLF,Chair,White,0.77437764,Seating,Seating,True
+402.753.42,NORRKER,CLIP,7,601.963.58,SUNDVIK,Children's chair,White,0.7731246,Seating,Seating,True
+402.753.42,NORRKER,CLIP,8,002.753.44,NORRKER,Stool,White birch,0.77297103,Seating,Seating,True
+402.753.42,NORRKER,CLIP,9,202.493.30,ODDVAR,Stool,Pine,0.7716576,Seating,Seating,True
+402.753.42,NORRKER,CLIP,10,902.675.56,MAMMUT,Children's chair,"In,outdoor,light green",0.76662827,Seating,Seating,True
+902.461.54,RISSLA,Colour Histogram,1,902.644.78,HLL,"Chair cushion, outdoor",Black,0.9999631,Storage,Seating,False
+902.461.54,RISSLA,Colour Histogram,2,702.645.54,HLL,"Chair cushion, outdoor",Black,0.9999631,Storage,Seating,False
+902.461.54,RISSLA,Colour Histogram,3,790.403.38,RYGGESTAD,Table,"Black,karpalund black",0.99972105,Storage,Other,False
+902.461.54,RISSLA,Colour Histogram,4,702.828.31,GUNNERN,Pedestal table,Grey,0.999593,Storage,Other,False
+902.461.54,RISSLA,Colour Histogram,5,390.403.40,RYGGESTAD,Table,"Black,grebbestad black",0.9995616,Storage,Other,False
+902.461.54,RISSLA,Colour Histogram,6,290.109.75,"BRAMSN,FLIS",Parasol with base,Black,0.99954295,Storage,Other,False
+902.461.54,RISSLA,Colour Histogram,7,402.961.08,HEKTAR,Pendant lamp,Dark grey,0.9994945,Storage,Other,False
+902.461.54,RISSLA,Colour Histogram,8,402.152.06,HEKTAR,Pendant lamp,Dark grey,0.9994945,Storage,Other,False
+902.461.54,RISSLA,Colour Histogram,9,603.029.62,LAUTERS,Table lamp base,Brown,0.9992892,Storage,Other,False
+902.461.54,RISSLA,Colour Histogram,10,801.060.12,FORS,Work lamp,Black,0.99924505,Storage,Other,False
+902.461.54,RISSLA,HOG,1,401.665.74,IVAR,Shelf,Pine,0.8791677,Storage,Storage,True
+902.461.54,RISSLA,HOG,2,002.095.99,STOCKHOLM,Plate,White,0.8608184,Storage,Other,False
+902.461.54,RISSLA,HOG,3,602.510.38,EKBY JRPEN,Shelf,White,0.8602616,Storage,Storage,True
+902.461.54,RISSLA,HOG,4,002.255.04,STOCKHOLM,Plate,White,0.85914016,Storage,Other,False
+902.461.54,RISSLA,HOG,5,801.439.53,EKBY STEN,Shelf,White,0.85811985,Storage,Storage,True
+902.461.54,RISSLA,HOG,6,603.323.70,HEMMAHOS,Bench pad,Black,0.85743904,Storage,Seating,False
+902.461.54,RISSLA,HOG,7,202.508.99,GODMORGON,"LED cabinet,wall lighting",,0.8555281,Storage,Storage,True
+902.461.54,RISSLA,HOG,8,402.406.25,TORNLIDEN,Table top,Pine veneer,0.85545516,Storage,Other,False
+902.461.54,RISSLA,HOG,9,702.735.96,FLISAT,Knob rack with 4 knobs,,0.8530499,Storage,Other,False
+902.461.54,RISSLA,HOG,10,690.109.35,KOMPLEMENT,Pull-out tray with jewellery insert,"White,red",0.852267,Storage,Storage,True
+902.461.54,RISSLA,CLIP,1,602.636.06,TJENA,Box with compartments,Black,0.81454724,Storage,Storage,True
+902.461.54,RISSLA,CLIP,2,002.636.33,TJENA,Box with lid,Black,0.7841558,Storage,Storage,True
+902.461.54,RISSLA,CLIP,3,202.382.23,VARD,Bed storage box,Black,0.7746482,Storage,Storage,True
+902.461.54,RISSLA,CLIP,4,402.903.66,SKUBB,Storage case,Black,0.77107453,Storage,Storage,True
+902.461.54,RISSLA,CLIP,5,502.636.02,TJENA,Box with lid,Black,0.7573055,Storage,Storage,True
+902.461.54,RISSLA,CLIP,6,903.279.18,SLKTING,Box with compartments,"Grey,green",0.7319069,Storage,Storage,True
+902.461.54,RISSLA,CLIP,7,602.699.53,FJLLA,Box with lid,Brown,0.72793347,Storage,Storage,True
+902.461.54,RISSLA,CLIP,8,402.636.26,TJENA,Box with lid,White,0.71497977,Storage,Storage,True
+902.461.54,RISSLA,CLIP,9,502.636.21,TJENA,Box with lid,White,0.71497977,Storage,Storage,True
+902.461.54,RISSLA,CLIP,10,701.774.77,GODMORGON,"Box with lid, set of 5",Transparent,0.7053653,Storage,Storage,True

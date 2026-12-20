@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Original IKEA dataset - do not upload
+images/
+text_data/
+
+# Generated local data
+thumbnails/
+features/
+prepared_products.csv
+room_metadata.csv
+room_products.csv
+
+# System files
+.DS_Store
+Thumbs.db
+# IKEA dataset-derived preview images
+grid_orders/*_grid_preview.png
