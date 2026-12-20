@@ -97,6 +97,7 @@ The results showed that different methods identify different types of similarity
 |---|---:|---:|---:|
 | NORRKER Chair | 50% | 100% | 90% |
 | RISSLA Box File | 0% | 50% | 100% |
+![Broader Product Family Comparison](experiments/charts/broader_product_family_comparison.png)
 
 ### Grid Arrangement Comparison
 
@@ -105,6 +106,9 @@ The results showed that different methods identify different types of similarity
 | Original | 0.5103 | 3.34% |
 | Random | 0.4439 | 0.41% |
 | Similarity-based | 0.7997 | 41.26% |
+![Grid Arrangement Comparison](experiments/charts/grid_arrangement_comparison.png)
+
+![Category Consistency](experiments/charts/category_consistency.png)
 
 The similarity-based arrangement produced the highest mean neighbouring similarity.
 
