@@ -270,3 +270,7 @@ The code was run and tested locally. Experiment results were checked using gener
 
 **Project:** Furniture Intelligence Explorer  
 **Course:** Visual AI 
+
+## Project Showcase Video
+
+[Watch the Furniture Intelligence Explorer – Project Showcase](https://youtu.be/g_4LIj9U68w)
