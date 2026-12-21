@@ -255,10 +255,11 @@ The generated experiment results and charts are saved in the `experiments` direc
 
 ## 11. References
 
-1. Tautkute, I., et al. (2017). *What Looks Good with my Sofa: Multimodal Search Engine for Interior Design*. FedCSIS. DOI: 10.15439/2017F56.
-2. IvonaTau. *Interior Design Dataset – IKEA*. https://github.com/IvonaTau/ikea
-3. Radford, A., et al. (2021). *Learning Transferable Visual Models From Natural Language Supervision*. ICML.
-4. LAION. *CLIP ViT-B/32, LAION-2B pretrained checkpoint*. https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K
+## References
+
+1. IvonaTau. (n.d.). *Interior Design Dataset – IKEA*. [Dataset repository](https://github.com/IvonaTau/ikea).
+
+2. LAION. (n.d.). *CLIP ViT-B/32 – LAION-2B*. [Pretrained model](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K).
 
 ## 12. AI Usage Disclosure
 
