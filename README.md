@@ -267,10 +267,8 @@ ChatGPT was used to assist with understanding the dataset, explaining feature ex
 The code was run and tested locally. Experiment results were checked using generated CSV files and charts.
 
 ---
-
-**Project:** Furniture Intelligence Explorer  
-**Course:** Visual AI 
+## Project Report
+[View the Furniture Intelligence Explorer – Visual Data Exploration Report](report/Furniture_Intelligence_Explorer_Report.pdf)
 
 ## Project Showcase Video
-
 [Watch the Furniture Intelligence Explorer – Project Showcase](https://youtu.be/g_4LIj9U68w)
